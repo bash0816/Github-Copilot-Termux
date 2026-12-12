@@ -2,7 +2,7 @@
   "wrapperVersion": "2.0.0",
   "copilot": {
     "package": "@github/copilot-linux-arm64",
-    "version": "1.0.124",
-    "integrity": "sha512-MoW+AnEIWuOvpSaB7uirFmKgyqtUGd3J/Dthe++IiBUF8Df2XDHjZdRN4dmP3o2ILFUzc5LdQaqIFM5nxfXRyw=="
+    "version": "1.0.125",
+    "integrity": "sha512-Q9X5sQcxFMgYXFWLqySdmPylyJkd14ot9jqtK+yiqtyuZHh+xo5g04AqFMnLjPiTxOr81EgNqctIwWpPq+Xbcg=="
   }
 }
