@@ -1,4 +1,17 @@
-## 1.0.128 — 2026-12-22 🚀 Latest / 最新版
+## 1.0.129 — 2026-12-25 🚀 Latest / 最新版
+
+upstream `@github/copilot@1.0.129` 追従。
+
+### Install
+
+```sh
+npm install -g @bash0816/copilot-termux@latest
+copilot-termux setup
+copilot --version
+```
+
+---
+## 1.0.128 — 2026-12-22 / 旧版
 
 upstream `@github/copilot@1.0.128` 追従。
 
