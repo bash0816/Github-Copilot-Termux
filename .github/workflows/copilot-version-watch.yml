@@ -96,7 +96,6 @@ jobs:
             m.copilot_version = process.env.NEW_VERSION_ENV;
             m.last_updated = process.env.LAST_UPDATED_ENV;
             m.candidate_state = 'none';
-            m.canonical_package_status = 'not_published';
             m.latest_candidate_version = null;
             fs.writeFileSync(process.env.MANIFEST_ENV, JSON.stringify(m, null, 2) + '\n');
           "
